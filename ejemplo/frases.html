@@ -6,54 +6,54 @@
 <title>Frases · Semilla de Fe</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: Georgia, serif; color: #2C2C2A; background: #fff; }
+  body { font-family: Georgia, serif; color: #eee7dd; background: #191815; }
   a { text-decoration: none; color: inherit; }
 
-  nav { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 2rem; border-bottom: 0.5px solid #D3D1C7; background: #fff; position: sticky; top: 0; z-index: 100; }
-  .nav-logo { font-size: 1.2rem; font-weight: 600; color: #3B6D11; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 2rem; border-bottom: 0.5px solid #D3D1C7; background: #191815; position: sticky; top: 0; z-index: 100; }
+  .nav-logo { font-size: 1.2rem; font-weight: 600; color: #ebc98f; }
   .nav-links { display: flex; gap: 1.5rem; font-size: 0.88rem; font-family: Arial, sans-serif; }
-  .nav-links a { color: #5F5E5A; }
-  .nav-links a:hover { color: #3B6D11; }
-  .nav-links a.active { color: #3B6D11; font-weight: 600; border-bottom: 2px solid #3B6D11; padding-bottom: 2px; }
+  .nav-links a { color: #d5cbbd; }
+  .nav-links a:hover { color: #ebc98f; }
+  .nav-links a.active { color: #ebc98f; font-weight: 600; border-bottom: 2px solid #3B6D11; padding-bottom: 2px; }
 
   /* HERO */
-  .hero { background: linear-gradient(160deg, #EAF3DE 0%, #fff 60%); padding: 3.5rem 2rem 2.5rem; text-align: center; }
-  .hero-badge { display: inline-block; background: #C0DD97; color: #27500A; font-size: 0.78rem; font-family: Arial, sans-serif; padding: 4px 14px; border-radius: 20px; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 1rem; }
-  .hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 700; color: #173404; margin-bottom: 0.75rem; }
-  .hero p { font-size: 1rem; color: #5F5E5A; max-width: 500px; margin: 0 auto; line-height: 1.7; font-family: Arial, sans-serif; }
+  .hero { background: linear-gradient(155deg,#3a3224,#181713); padding: 3.5rem 2rem 2.5rem; text-align: center; }
+  .hero-badge { display: inline-block; background: #3f3526; color: #f1dfb9; font-size: 0.78rem; font-family: Arial, sans-serif; padding: 4px 14px; border-radius: 20px; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 1rem; }
+  .hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 700; color: #fff4de; margin-bottom: 0.75rem; }
+  .hero p { font-size: 1rem; color: #d5cbbd; max-width: 500px; margin: 0 auto; line-height: 1.7; font-family: Arial, sans-serif; }
 
   /* CARRUSEL */
   .carrusel-wrap { max-width: 760px; margin: 2.5rem auto 0; padding: 0 2rem; }
-  .carrusel-card { background: #173404; border-radius: 16px; padding: 3rem 2.5rem; text-align: center; min-height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+  .carrusel-card { background: #27231d; border-radius: 16px; padding: 3rem 2.5rem; text-align: center; min-height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
   .carrusel-frase { font-size: clamp(1.2rem, 3vw, 1.6rem); color: #EAF3DE; font-style: italic; line-height: 1.6; margin-bottom: 1rem; }
-  .carrusel-autor { font-size: 0.85rem; color: #97C459; font-family: Arial, sans-serif; letter-spacing: 0.05em; }
+  .carrusel-autor { font-size: 0.85rem; color: #e0cba0; font-family: Arial, sans-serif; letter-spacing: 0.05em; }
   .carrusel-controles { display: flex; justify-content: center; align-items: center; gap: 1rem; margin-top: 1.2rem; }
-  .carrusel-btn { background: #EAF3DE; border: none; border-radius: 8px; padding: 0.5rem 1.2rem; font-size: 1rem; cursor: pointer; color: #173404; transition: background 0.2s; }
-  .carrusel-btn:hover { background: #C0DD97; }
+  .carrusel-btn { background: #29251e; border: none; border-radius: 8px; padding: 0.5rem 1.2rem; font-size: 1rem; cursor: pointer; color: #fff4de; transition: background 0.2s; }
+  .carrusel-btn:hover { background: #3f3526; }
   .carrusel-dots { display: flex; gap: 6px; }
   .dot { width: 8px; height: 8px; border-radius: 50%; background: #D3D1C7; transition: background 0.2s; }
-  .dot.activo { background: #3B6D11; }
+  .dot.activo { background: #50422d; }
 
   /* GRILLA */
   .grilla-section { max-width: 960px; margin: 3rem auto 0; padding: 0 2rem; }
-  .seccion-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: #639922; font-family: Arial, sans-serif; margin-bottom: 0.5rem; }
-  .seccion-titulo { font-size: 1.6rem; font-weight: 700; color: #173404; margin-bottom: 1.5rem; }
+  .seccion-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: #dfbc80; font-family: Arial, sans-serif; margin-bottom: 0.5rem; }
+  .seccion-titulo { font-size: 1.6rem; font-weight: 700; color: #fff4de; margin-bottom: 1.5rem; }
   .grilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
-  .frase-card { background: #EAF3DE; border-radius: 12px; padding: 1.4rem 1.2rem; border: 0.5px solid #C0DD97; }
-  .frase-card blockquote { font-size: 0.95rem; color: #173404; font-style: italic; line-height: 1.6; margin-bottom: 0.6rem; }
-  .frase-card cite { font-size: 0.78rem; color: #639922; font-family: Arial, sans-serif; font-style: normal; }
+  .frase-card { background: #29251e; border-radius: 12px; padding: 1.4rem 1.2rem; border: 0.5px solid #C0DD97; }
+  .frase-card blockquote { font-size: 0.95rem; color: #fff4de; font-style: italic; line-height: 1.6; margin-bottom: 0.6rem; }
+  .frase-card cite { font-size: 0.78rem; color: #dfbc80; font-family: Arial, sans-serif; font-style: normal; }
 
   /* LISTA CON REFLEXIÓN */
   .lista-section { max-width: 760px; margin: 3rem auto 0; padding: 0 2rem; }
   .lista-item { border-left: 3px solid #3B6D11; padding: 1rem 0 1rem 1.5rem; margin-bottom: 1.5rem; }
-  .lista-frase { font-size: 1.05rem; color: #173404; font-style: italic; margin-bottom: 0.5rem; }
-  .lista-ref { font-size: 0.8rem; color: #639922; font-family: Arial, sans-serif; margin-bottom: 0.5rem; }
-  .lista-reflexion { font-size: 0.9rem; color: #5F5E5A; font-family: Arial, sans-serif; line-height: 1.65; }
+  .lista-frase { font-size: 1.05rem; color: #fff4de; font-style: italic; margin-bottom: 0.5rem; }
+  .lista-ref { font-size: 0.8rem; color: #dfbc80; font-family: Arial, sans-serif; margin-bottom: 0.5rem; }
+  .lista-reflexion { font-size: 0.9rem; color: #d5cbbd; font-family: Arial, sans-serif; line-height: 1.65; }
 
-  footer { padding: 2rem; text-align: center; border-top: 0.5px solid #D3D1C7; font-family: Arial, sans-serif; font-size: 0.85rem; color: #888780; margin-top: 3rem; }
-  footer span { color: #3B6D11; }
+  footer { padding: 2rem; text-align: center; border-top: 0.5px solid #D3D1C7; font-family: Arial, sans-serif; font-size: 0.85rem; color: #bcb4a7; margin-top: 3rem; }
+  footer span { color: #ebc98f; }
 </style>
-</head>
+<style>@media(max-width:780px){nav{flex-wrap:wrap;gap:.6rem;padding:.8rem 1rem}.nav-links{display:flex;flex-wrap:wrap;gap:.65rem}}</style></head>
 <body>
 
 <nav>
@@ -61,9 +61,11 @@
   <div class="nav-links">
     <a href="index.html">Inicio</a>
     <a href="devocionales.html">Devocionales</a>
-    <a href="frases.html" class="active">Frases</a>
-    <a href="media.html">Música & Podcast</a>
+    <a href="frases.html">Frases</a>
+    <a href="musica.html">Música</a>
+    <a href="podcast.html">Podcast</a>
     <a href="index.html#canales">Comunidad</a>
+<a href="shud/index.html">SHUD</a>
   </div>
 </nav>
 
