@@ -1,4 +1,0 @@
-
-(()=>{const input=document.querySelector('#study-search'),filter=document.querySelector('#study-filter'),cards=[...document.querySelectorAll('.study-card')];const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');const update=()=>{const q=norm(input.value.trim());let count=0;cards.forEach(c=>{const visible=(!filter.value||c.dataset.category===filter.value)&&norm(c.textContent+' '+c.dataset.keywords).includes(q);c.hidden=!visible;if(visible)count++});document.querySelector('#study-count').textContent=count+' '+(count===1?'estudio':'estudios');document.querySelector('#study-empty').hidden=count!==0};input.addEventListener('input',update);filter.addEventListener('change',update);})();
-const legacyStudies=new Set(["enfermedad", "justificados-por-la-fe", "legalidad", "pobreza", "proclamar", "sin-control"]);
-if(legacyStudies.has(location.hash.slice(1)))location.replace('estudios/'+location.hash.slice(1)+'/index.html');
