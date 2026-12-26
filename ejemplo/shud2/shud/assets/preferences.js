@@ -1,0 +1,1 @@
+(()=>{try{const theme=localStorage.getItem('shud-theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;if(localStorage.getItem('shud-motion')==='off')document.documentElement.dataset.motion='off'}catch(e){}})();
